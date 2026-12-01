@@ -531,6 +531,45 @@
   border-color:rgba(221,183,121,.34);
 }
 
+.poetry-section .poem-work{
+  display:grid;
+  grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);
+  gap:clamp(54px,8vw,118px);
+  padding:clamp(50px,6vw,76px) 0;
+  align-items:center;
+}
+
+.poetry-section .poem-heading .work-type{
+  color:#e1b875;
+}
+
+.poetry-section .poem-heading h3{
+  max-width:620px;
+  margin:16px 0 24px;
+  color:#fff8e9;
+  font:500 clamp(42px,5vw,64px)/1.04 'Playfair Display',Georgia,serif;
+  letter-spacing:-.04em;
+  text-wrap:balance;
+  text-shadow:0 6px 26px rgba(0,0,0,.36);
+}
+
+.poetry-section .poem-heading p{
+  max-width:390px;
+  margin:0;
+  color:rgba(224,222,211,.72);
+  font-size:11px;
+  line-height:1.7;
+  letter-spacing:.02em;
+}
+
+.poetry-section .poem-text{
+  min-width:0;
+  padding:clamp(24px,3.2vw,38px) 0 clamp(22px,3vw,34px) clamp(24px,3.4vw,42px);
+  border-left:1px solid rgba(221,183,121,.48);
+  color:#f5ebdd;
+  font:400 clamp(18px,2vw,23px)/1.9 'Playfair Display',Georgia,serif;
+}
+
 .poetry-section .recording-work{
   position:relative;
   display:grid!important;
@@ -1118,6 +1157,19 @@
     gap:34px;
   }
 
+  .poetry-section .poem-work{
+    grid-template-columns:1fr;
+    gap:25px;
+  }
+
+  .poetry-section .poem-heading h3{
+    max-width:700px;
+  }
+
+  .poetry-section .poem-text{
+    max-width:720px;
+  }
+
   .poetry-section .recording-heading h3{
     max-width:700px;
   }
@@ -1195,6 +1247,21 @@
   .poetry-section .recording-work{
     gap:30px;
     padding:52px 0 44px;
+  }
+
+  .poetry-section .poem-work{
+    gap:24px;
+    padding:48px 0 42px;
+  }
+
+  .poetry-section .poem-heading h3{
+    margin:14px 0 20px;
+    font-size:clamp(39px,12vw,52px);
+  }
+
+  .poetry-section .poem-text{
+    padding:22px 0 18px 20px;
+    font-size:18px;
   }
 
   .poetry-section .recording-heading h3{

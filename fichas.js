@@ -35,6 +35,11 @@
     attribution: 'Datos de procedencia, pendientes de documentación.',
     text: null
   }];
+  const poems = [{
+    title: 'Qué bonita es la vida',
+    author: 'Hilario Martínez Morales',
+    text: 'Qué bonita es la vida cuando hay que reír,\nqué bonita ilusión cuando ves el sol salir,\nasomado a tu ventana en esa mañana de abril.'
+  }];
   const publications = [{
     title: 'Lazos de Historia y Poesía',
     image: `${imagePath}Lazos de historia y poesia.jpg`,
@@ -185,10 +190,20 @@
     });
   }
 
+  function renderPoem(poem) {
+    return `<article class="work poem-work">
+      <div class="poem-heading">
+        <div class="work-type">Poema</div>
+        <h3>${escapeHtml(poem.title)}</h3>
+        <p>${escapeHtml(poem.author)}</p>
+      </div>
+      <div class="poem-text" lang="es">${escapeHtml(poem.text).replace(/\n/g, '<br>')}</div>
+    </article>`;
+  }
+
   function renderPoetry() {
     const foundRomance = recordings.filter(recording => recording.type === 'Romance musical');
-    const missingPoems = `<p class="collection-pending">Poemas en proceso de incorporación; grabaciones aún no disponibles.</p>`;
-    poetryList.innerHTML = `${foundRomance.map(renderRecording).join('')}${missingPoems}`;
+    poetryList.innerHTML = `${poems.map(renderPoem).join('')}${foundRomance.map(renderRecording).join('')}`;
   }
 
   function renderPublications() {
