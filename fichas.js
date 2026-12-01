@@ -43,7 +43,7 @@
     title: 'Poema de los Escobazos',
     author: 'Hilario Martínez Morales',
     history: 'Breve historia de los ESCOBAZOS. Fiesta "ÚNICA" en el mundo, que se viene celebrando ininterrumpidamente en Jarandilla de la Vera desde hace aproximadamente dos siglos el día 7 de diciembre, y que a principios del siglo XX se la conocía como: «La Procesión de los Burros».',
-    text: 'siete de diciembre nueve de la noche\nson toda jarandilla canta encendiendo un escobon\nnoche de fuego y pasion\ny en mis manos un escobon que arde en mi corazon\ndel tamboril el ritmo y el son\ny de mis labios la cancion para gritar con emocion\nviva la Vigen de la Concepcion\nde caballerias la procesion\ny yo rodando coo un troncon\nhasta llegar al charcon de bodegas y pitarras\nantes de la procesion de la sarten y la cuchara\nsale el dindon y del caldero el rentinton\ndonde se hacen las migas con pimenton.'
+    text: 'siete de diciembre nueve de la noche\nson toda jarandilla canta encendiendo un escobon\nnoche de fuego y pasion\ny en mis manos un escobon que arde en mi corazon\ndel tamboril el ritmo y el son\ny de mis labios la cancion para gritar con emocion\n    viva la Vigen de la Concepcion\nde caballerias la procesion\ny yo rodando como un troncon\nhasta llegar al charcon de bodegas y pitarras\nantes de la procesion de la sarten y la cuchara\nsale el dindon y del caldero el rentinton\ndonde se hacen las migas con pimenton.'
   }];
   const publications = [{
     title: 'Lazos de Historia y Poesía',
