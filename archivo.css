@@ -566,15 +566,15 @@
   max-width:520px;
   margin-top:22px;
   color:rgba(245,235,221,.82);
-  font-size:13px;
-  line-height:1.75;
+  font-size:17px;
+  line-height:1.65;
 }
 
 .poetry-section .poem-history strong{
   display:block;
   margin-bottom:7px;
   color:#e1b875;
-  font-size:10px;
+  font-size:13px;
   line-height:1.5;
   letter-spacing:.12em;
   text-transform:uppercase;
