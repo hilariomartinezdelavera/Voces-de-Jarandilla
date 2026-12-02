@@ -1,6 +1,6 @@
 # Voces de Jarandilla
 
-siete de diciembre nueve de la noche son toda jarandilla canta encendiendo un escobon noche de fuego y pasion y en mis manos un escobon que arde en mi corazon del tamboril el ritmo y el son y de mis labios la cancion para gritar con emocion viva la Vigen de la Concepcion de caballerias la procesion y yo rodando coo un troncon hasta llegar al charcon de bodegas y pitarras antes de la procesion de la sarten y la cuchara sale el dindon y del caldero el rentinton donde se hacen las migas con pimenton.
+siete de diciembre nueve de la noche son toda jarandilla canta encendiendo un escobon Para alumbrar a la Virgen de la Concepcion. noche de fuego y pasion y en mis manos un escobon que arde en mi corazon del tamboril el ritmo y el son y de mis labios la cancion para gritar con emocion viva la Vigen de la Concepcion de caballerias la procesion y yo rodando coo un troncon hasta llegar al charcon de bodegas y pitarras antes de la procesion de la sarten y la cuchara sale el dindon y del caldero el rentinton donde se hacen las migas con pimenton.
 
 Archivo estático de poemas, canciones, publicaciones y memoria cultural de Jarandilla de la Vera.
 
