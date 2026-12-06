@@ -25,7 +25,7 @@
 </main><footer class="footer site-footer"><div class="shell footer-layout"><div class="footer-identity"><span class="footer-mark" aria-hidden="true">✻</span><div><p class="footer-name">VOCES DE JARANDILLA</p><p class="footer-tagline">MEMORIA VIVA DE LA VERA</p></div></div><p class="footer-statement">Un espacio dedicado a conservar y compartir la poesía, las canciones y la memoria cultural de Hilario Martínez Morales y Jarandilla de la Vera.</p><p class="footer-place">Jarandilla de la Vera · Extremadura</p></div></footer>
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1"><div class="dialog"><button class="close" aria-label="Cerrar ficha">×</button><div class="kicker" id="modal-type"></div><h2 id="modal-title"></h2><div class="meta" id="modal-meta"></div><div class="poem" id="modal-body"></div><div class="notice" id="modal-notice"></div><div class="audio-box" id="audio-box" hidden><b>Grabación original</b><audio controls id="player" preload="none"></audio></div><button class="copy-btn" id="copy">Copiar texto</button></div></div>
 <script>
-/* Añade tus obras en esta lista. Los archivos MP3 van en la carpeta audios. */
+/* Añade tus obras en esta lista. Los archivos MP3 van en recursos/musica/. */
 const obras=[
 {id:'canto-virgen',tipo:'cancion',titulo:'Canto a la Virgen de Sopetrán de Jarandilla de la Vera',subtitulo:'Alabanza y retrato poético tradicional',autor:'Tradición oral · Recuperación atribuida a Hilario Martínez Morales',texto:`Que vivan los reyes, que viva el reinado,
 el rey de los reyes, el Verbo encarnado.
@@ -64,6 +64,15 @@ Ese pie chiquito chiquitito pie que va caminando para
 Leganés…`,audio:''},
 {id:'rogativa',tipo:'cancion',titulo:'El milagro de la lluvia, Rogativa al Santo Cristo de la Caridad de Jarandilla',subtitulo:'Al Santo Cristo y a la Virgen de Sopetrán',autor:'Tradición oral · Recuperación atribuida a Hilario Martínez Morales',texto:`Los niños van por las calles\npidiendo un cacho de pan\nporque sus padres no tienen\nun sitio donde trabajar.\n\nSanto Cristo de humildad,\nque está entre dos cortinas.\nDamos el santo rocío\npara que grane la espiga.\n\nDamos el agua, Padre de Dios,\nte lo pedimos de corazón.\n\n¿Qué es aquello que reluce\nentre aquellos tomillares?\nLa Virgen de Sopetrán,\nque va por agua a los mares.\n\nDamos el agua, Padre de Dios,\nte lo pedimos de corazón.\n\n¿Qué es aquello que reluce\nencima de la custodia?\nLa Virgen de Sopetrán,\nque va por agua a la gloria.\n\nDamos el agua, Padre de Dios,\nte lo pedimos de corazón.\n\n¿Qué es aquello que reluce\nencima del campanario?\nLa Virgen de Sopetrán,\nque va regando los campos.\n\nDamos el agua, Padre de Dios,\nte lo pedimos de corazón.`,audio:''}
 ];
+obras.push({
+  id:'un-hombre-sin-fe',
+  tipo:'cancion',
+  titulo:'Un hombre sin fe',
+  subtitulo:'Grabación original · Letra pendiente de transcripción',
+  autor:'Archivo sonoro de Voces de Jarandilla',
+  texto:'',
+  audio:'recursos/musica/Un hombre sin fe.mp3'
+});
 const cards=document.querySelector('#cards'),search=document.querySelector('#search'),empty=document.querySelector('#empty');let filtro='todos';
 const paisaje=`<svg viewBox="0 0 360 145" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="360" height="145" fill="#d5d3b9"/><circle cx="279" cy="41" r="26" fill="#c18960"/><path d="M0 90l70-69 43 44 35-35 66 61 57-56 89 65v45H0" fill="#71897b"/><path d="M0 110l65-43 83 53 79-42 133 43v24H0" fill="#426c5e"/><path d="M0 125q84-20 164-4t196-4v28H0" fill="#204b43"/><path d="M60 94h43v39H60zm8-17h27v18H68zM218 90h48v44h-48z" fill="#e6d8bc"/><path d="M54 90h55M209 89h67" stroke="#9d593d" stroke-width="8"/><path d="M81 103h9v13h-9zm155-2h11v15h-11" fill="#527064"/></svg>`;
 const ramas=`<svg viewBox="0 0 360 145" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="360" height="145" fill="#a8b6a0"/><circle cx="175" cy="71" r="54" fill="none" stroke="#e5d4b1" stroke-width="2"/><path d="M0 145q125-78 360-15v15" fill="#476b53"/><path d="M40 145C100 68 190 85 317 7M145 95l-29-62M213 66l24-44M265 38l40 11" fill="none" stroke="#284c3e" stroke-width="8"/><path d="M113 53q-41-34-49 13 35 11 49-13m59 14q-1-54-44-37-2 35 44 37m86-30q28-52 54-17-18 31-54 17" fill="#6e8456"/></svg>`;

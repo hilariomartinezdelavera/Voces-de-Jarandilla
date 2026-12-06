@@ -23,6 +23,16 @@
       contextImageAlt: 'Representación artística de un altar religioso',
       contextImageCaption: 'Altar · Recreación artística',
       history: 'Como no podía ser de otra forma, esta rogativa al Santísimo Cristo, al igual que el canto a la Santísima Virgen de Sopetrán, me la cantó muchas veces mi abuela durante los años en que tuve la suerte de convivir con ella, en las décadas de 1960 y 1970. Como ya relato en mi libro Lazos de Historia y Poesía, el milagro tuvo lugar en Jarandilla de la Vera el 8 de abril de 1817. Ese día, por primera vez, el pueblo de Jarandilla sacó en procesión la sagrada imagen del Cristo Crucificado desde su ermita del Humilladero, situada en la avenida del Santo Cristo, s/n, hasta la parroquia de Santa María de la Torre, en la plaza de la Constitución (antigua fortaleza templaria). Durante la procesión le cantaron estos versos. Hoy, en el otoño de 2026, están en desuso y casi olvidados, pero gracias a la técnica y a los medios actuales podéis escucharlos en su canto original.'
+    },
+    'un-hombre-sin-fe': {
+      audio: `${musicPath}Un hombre sin fe.mp3`,
+      audioTitle: 'Un hombre sin fe',
+      image: `${imagePath}fondo.png`,
+      imageAlt: 'Imagen del archivo cultural de Jarandilla',
+      imageCaption: 'Archivo cultural de Jarandilla',
+      contextImage: `${imagePath}Ermita.png`,
+      contextImageAlt: 'Ermita de Jarandilla',
+      contextImageCaption: 'Jarandilla de la Vera'
     }
   };
   const recordings = [{
@@ -119,6 +129,13 @@
     const title = work.titulo;
     const artwork = renderArtwork(work.image, work.imageAlt, work.imageCaption);
     const context = renderArtwork(work.contextImage, work.contextImageAlt, work.contextImageCaption, 'context-art');
+    const lyrics = work.texto
+      ? `<div class="lyrics song-lyrics" lang="es">${renderLyrics(work.texto)}</div>`
+      : '<p class="transcription-note">Letra pendiente de transcripción.</p>';
+    const copyButton = work.texto
+      ? `<button class="copy-btn" type="button" data-copy="${escapeHtml(work.id)}">Copiar letra</button>
+        <span class="copy-status" role="status" aria-live="polite"></span>`
+      : '';
     const history = work.history
       ? `<aside class="work-history"><h4>Breve historia</h4><p>${escapeHtml(work.history)}</p></aside>`
       : '';
@@ -129,10 +146,9 @@
         <h3>${escapeHtml(title)}</h3>
         <p class="work-attribution">${escapeHtml(work.autor)}</p>
         ${history}
-        <div class="lyrics song-lyrics" lang="es">${renderLyrics(work.texto)}</div>
+        ${lyrics}
         ${renderPlayer(work.audio, work.audioTitle)}
-        <button class="copy-btn" type="button" data-copy="${escapeHtml(work.id)}">Copiar letra</button>
-        <span class="copy-status" role="status" aria-live="polite"></span>
+        ${copyButton}
       </div>
     </article>`;
   }
