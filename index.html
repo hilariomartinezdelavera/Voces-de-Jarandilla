@@ -82,6 +82,6 @@ function cerrar(){document.querySelector('#modal').classList.remove('open');docu
 document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{document.querySelector('.filter.active').classList.remove('active');b.classList.add('active');filtro=b.dataset.filter;render();}));search.addEventListener('input',render);document.querySelector('.close').addEventListener('click',cerrar);document.querySelector('#modal').addEventListener('click',e=>{if(e.target.id==='modal')cerrar()});document.addEventListener('keydown',e=>{if(e.key==='Escape')cerrar()});document.querySelector('.menu').addEventListener('click',()=>{const n=document.querySelector('#nav');n.classList.toggle('open');document.querySelector('.menu').setAttribute('aria-expanded',n.classList.contains('open'))});document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('#nav').classList.remove('open')));
 render();
 </script>
-<script src="fichas.js"></script>
+<script src="fichas.js?v=4ebad07"></script>
 <script src="portada.js"></script>
 </body></html>
