@@ -27,7 +27,7 @@
     'un-hombre-sin-fe': {
       audio: `${musicPath}Un hombre sin fe.mp3`,
       audioTitle: 'Un hombre sin fe',
-      autor: 'Autor de la música y la letra: Hilario, poeta jarandillano del siglo XXI.',
+      autor: 'Título de la canción: Un hombre sin fe. Autor de la música y la letra: Hilario, poeta jarandillano del siglo XXI.',
       image: `${imagePath}fondo.png`,
       imageAlt: 'Imagen del archivo cultural de Jarandilla',
       imageCaption: 'Archivo cultural de Jarandilla',
