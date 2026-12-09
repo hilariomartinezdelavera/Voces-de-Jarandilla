@@ -89,14 +89,25 @@
       contextImage: `${imagePath}Ermita.png`,
       contextImageAlt: 'Ermita de Jarandilla',
       contextImageCaption: 'Jarandilla de la Vera'
+    },
+    'la-vera-y-mi-dulce-companera': {
+      audio: `${musicPath}Romance  del Estripaterrones Verato.mp3`,
+      audioTitle: 'La Vera y mi dulce compañera',
+      autor: 'Hilario Martínez Morales',
+      image: `${imagePath}fondo.png`,
+      imageAlt: 'Imagen del archivo cultural de Jarandilla',
+      imageCaption: 'Archivo cultural de Jarandilla',
+      contextImage: `${imagePath}Ermita.png`,
+      contextImageAlt: 'Ermita de Jarandilla',
+      contextImageCaption: 'Jarandilla de la Vera'
     }
   };
   const recordings = [{
     id: 'romance-estripaterrones',
-    title: 'Romance al campesino estripaterrones de la Vera y su dulce compañera',
+    title: 'La Vera y mi dulce compañera',
     type: 'Romance musical',
     audio: `${musicPath}Romance  del Estripaterrones Verato.mp3`,
-    audioTitle: 'Romance al campesino estripaterrones de la Vera y su dulce compañera',
+    audioTitle: 'La Vera y mi dulce compañera',
     format: 'Versión MP3 · WAV original conservado localmente',
     attribution: 'Datos de procedencia, pendientes de documentación.',
     text: null
