@@ -34,6 +34,61 @@
       contextImage: `${imagePath}Ermita.png`,
       contextImageAlt: 'Ermita de Jarandilla',
       contextImageCaption: 'Jarandilla de la Vera'
+    },
+    'despierta-companera': {
+      audio: `${musicPath}Despierta ya compañera.mp3`,
+      audioTitle: 'Despierta ya compañera',
+      autor: 'Hilario Martínez Morales',
+      image: `${imagePath}fondo.png`,
+      imageAlt: 'Imagen del archivo cultural de Jarandilla',
+      imageCaption: 'Archivo cultural de Jarandilla',
+      contextImage: `${imagePath}Ermita.png`,
+      contextImageAlt: 'Ermita de Jarandilla',
+      contextImageCaption: 'Jarandilla de la Vera'
+    },
+    'el-viento-me-dara-la-razon': {
+      audio: `${musicPath}El Viento Me Dará la Razón (1).mp3`,
+      audioTitle: 'El Viento Me Dará la Razón',
+      autor: 'Hilario Martínez Morales',
+      image: `${imagePath}fondo.png`,
+      imageAlt: 'Imagen del archivo cultural de Jarandilla',
+      imageCaption: 'Archivo cultural de Jarandilla',
+      contextImage: `${imagePath}Ermita.png`,
+      contextImageAlt: 'Ermita de Jarandilla',
+      contextImageCaption: 'Jarandilla de la Vera'
+    },
+    'la-muerte-de-viriato': {
+      audio: `${musicPath}La muerte de Viriato.mp3`,
+      audioTitle: 'La muerte de Viriato',
+      autor: 'Hilario Martínez Morales',
+      image: `${imagePath}fondo.png`,
+      imageAlt: 'Imagen del archivo cultural de Jarandilla',
+      imageCaption: 'Archivo cultural de Jarandilla',
+      contextImage: `${imagePath}Ermita.png`,
+      contextImageAlt: 'Ermita de Jarandilla',
+      contextImageCaption: 'Jarandilla de la Vera'
+    },
+    'los-escobazos': {
+      audio: `${musicPath}los escobazos.mp3`,
+      audioTitle: 'Los Escobazos',
+      autor: 'Hilario Martínez Morales',
+      image: `${imagePath}fondo.png`,
+      imageAlt: 'Imagen del archivo cultural de Jarandilla',
+      imageCaption: 'Archivo cultural de Jarandilla',
+      contextImage: `${imagePath}Ermita.png`,
+      contextImageAlt: 'Ermita de Jarandilla',
+      contextImageCaption: 'Jarandilla de la Vera'
+    },
+    'venero-del-emperador': {
+      audio: `${musicPath}Venero del Emperador.mp3`,
+      audioTitle: 'Venero del Emperador',
+      autor: 'Hilario Martínez Morales',
+      image: `${imagePath}fondo.png`,
+      imageAlt: 'Imagen del archivo cultural de Jarandilla',
+      imageCaption: 'Archivo cultural de Jarandilla',
+      contextImage: `${imagePath}Ermita.png`,
+      contextImageAlt: 'Ermita de Jarandilla',
+      contextImageCaption: 'Jarandilla de la Vera'
     }
   };
   const recordings = [{
@@ -95,6 +150,17 @@
     const media = audioWorks[work.id];
     if (media) Object.assign(work, media);
     work.mediaType = 'Canción tradicional';
+  }
+  for (const [id, media] of Object.entries(audioWorks)) {
+    if (obras.some(work => work.id === id)) continue;
+    obras.push({
+      id,
+      tipo: 'cancion',
+      titulo: media.audioTitle,
+      subtitulo: 'Canción de Hilario Martínez Morales',
+      texto: '',
+      ...media
+    });
   }
 
   function renderLyrics(text) {
