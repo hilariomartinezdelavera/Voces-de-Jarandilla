@@ -21,7 +21,7 @@ Las letras existentes están conservadas en la lista `obras` de `index.html`. Pa
 
 ## Inventario de recursos encontrado
 
-En `recursos/musica` hay tres versiones MP3 usadas por la web: `Canto a la Virgen de Sopetrán de Jarandilla.mp3`, `Canto al cristo de la Caridad.mp3` y `Romance  del Estripaterrones Verato.mp3`. El WAV de 92 MB del romance se conserva localmente como original, pero se excluye del repositorio. No se han encontrado las dos grabaciones de poemas anunciadas. La relación entre el audio del Cristo y la transcripción de la rogativa está pendiente de cotejo.
+En `recursos/musica` se conservan las grabaciones originales. La ficha de «La Vera y mi dulce compañera» utiliza `la vera y mi dulce compañera. (4).mp3`; el MP3 anterior, `Romance  del Estripaterrones Verato.mp3`, permanece en el repositorio, pero ya no se muestra en la web. El WAV de 92 MB del romance se conserva localmente como original, pero se excluye del repositorio. No se han encontrado las dos grabaciones de poemas anunciadas. La relación entre el audio del Cristo y la transcripción de la rogativa está pendiente de cotejo.
 
 La web utiliza `fondo.png`, `virgen.png`, `cristo.png`, `altar.png`, `Ermita.png`, el retrato y las portadas de publicaciones. Las imágenes de referencia son maquetas y no se publican.
 
