@@ -38,7 +38,7 @@
     'despierta-companera': {
       audio: `${musicPath}Despierta ya compañera.mp3`,
       audioTitle: 'Despierta ya compañera',
-      autor: 'Hilario Martínez Morales',
+      autor: 'Autor de la música y la letra: Hilario Martínez Morales, poeta jarandillano del siglo XXI.',
       image: `${imagePath}fondo.png`,
       imageAlt: 'Imagen del archivo cultural de Jarandilla',
       imageCaption: 'Archivo cultural de Jarandilla',
@@ -49,7 +49,7 @@
     'el-viento-me-dara-la-razon': {
       audio: `${musicPath}El Viento Me Dará la Razón (1).mp3`,
       audioTitle: 'El Viento Me Dará la Razón',
-      autor: 'Hilario Martínez Morales',
+      autor: 'Autor de la música y la letra: Hilario Martínez Morales, poeta jarandillano del siglo XXI.',
       image: `${imagePath}fondo.png`,
       imageAlt: 'Imagen del archivo cultural de Jarandilla',
       imageCaption: 'Archivo cultural de Jarandilla',
@@ -60,7 +60,7 @@
     'la-muerte-de-viriato': {
       audio: `${musicPath}La muerte de Viriato.mp3`,
       audioTitle: 'La muerte de Viriato',
-      autor: 'Hilario Martínez Morales',
+      autor: 'Autor de la música y la letra: Hilario Martínez Morales, poeta jarandillano del siglo XXI.',
       image: `${imagePath}fondo.png`,
       imageAlt: 'Imagen del archivo cultural de Jarandilla',
       imageCaption: 'Archivo cultural de Jarandilla',
@@ -71,7 +71,7 @@
     'los-escobazos': {
       audio: `${musicPath}los escobazos.mp3`,
       audioTitle: 'Los Escobazos',
-      autor: 'Hilario Martínez Morales',
+      autor: 'Autor de la música y la letra: Hilario Martínez Morales, poeta jarandillano del siglo XXI.',
       image: `${imagePath}fondo.png`,
       imageAlt: 'Imagen del archivo cultural de Jarandilla',
       imageCaption: 'Archivo cultural de Jarandilla',
@@ -82,7 +82,7 @@
     'venero-del-emperador': {
       audio: `${musicPath}Venero del Emperador.mp3`,
       audioTitle: 'Venero del Emperador',
-      autor: 'Hilario Martínez Morales',
+      autor: 'Autor de la música y la letra: Hilario Martínez Morales, poeta jarandillano del siglo XXI.',
       image: `${imagePath}fondo.png`,
       imageAlt: 'Imagen del archivo cultural de Jarandilla',
       imageCaption: 'Archivo cultural de Jarandilla',

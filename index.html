@@ -77,8 +77,8 @@ obras.push({
   id:'despierta-companera',
   tipo:'cancion',
   titulo:'Despierta ya compañera',
-  subtitulo:'Canción de Hilario Martínez Morales',
-  autor:'Hilario Martínez Morales',
+  subtitulo:'Autor de la música y la letra: Hilario Martínez Morales, poeta jarandillano del siglo XXI.',
+  autor:'Autor de la música y la letra: Hilario Martínez Morales, poeta jarandillano del siglo XXI.',
   texto:'',
   audio:'recursos/musica/Despierta ya compañera.mp3'
 });
@@ -86,8 +86,8 @@ obras.push({
   id:'el-viento-me-dara-la-razon',
   tipo:'cancion',
   titulo:'El Viento Me Dará la Razón',
-  subtitulo:'Canción de Hilario Martínez Morales',
-  autor:'Hilario Martínez Morales',
+  subtitulo:'Autor de la música y la letra: Hilario Martínez Morales, poeta jarandillano del siglo XXI.',
+  autor:'Autor de la música y la letra: Hilario Martínez Morales, poeta jarandillano del siglo XXI.',
   texto:'',
   audio:'recursos/musica/El Viento Me Dará la Razón (1).mp3'
 });
@@ -95,8 +95,8 @@ obras.push({
   id:'la-muerte-de-viriato',
   tipo:'cancion',
   titulo:'La muerte de Viriato',
-  subtitulo:'Canción de Hilario Martínez Morales',
-  autor:'Hilario Martínez Morales',
+  subtitulo:'Autor de la música y la letra: Hilario Martínez Morales, poeta jarandillano del siglo XXI.',
+  autor:'Autor de la música y la letra: Hilario Martínez Morales, poeta jarandillano del siglo XXI.',
   texto:'',
   audio:'recursos/musica/La muerte de Viriato.mp3'
 });
@@ -104,8 +104,8 @@ obras.push({
   id:'los-escobazos',
   tipo:'cancion',
   titulo:'Los Escobazos',
-  subtitulo:'Canción de Hilario Martínez Morales',
-  autor:'Hilario Martínez Morales',
+  subtitulo:'Autor de la música y la letra: Hilario Martínez Morales, poeta jarandillano del siglo XXI.',
+  autor:'Autor de la música y la letra: Hilario Martínez Morales, poeta jarandillano del siglo XXI.',
   texto:'',
   audio:'recursos/musica/los escobazos.mp3'
 });
@@ -113,8 +113,8 @@ obras.push({
   id:'venero-del-emperador',
   tipo:'cancion',
   titulo:'Venero del Emperador',
-  subtitulo:'Canción de Hilario Martínez Morales',
-  autor:'Hilario Martínez Morales',
+  subtitulo:'Autor de la música y la letra: Hilario Martínez Morales, poeta jarandillano del siglo XXI.',
+  autor:'Autor de la música y la letra: Hilario Martínez Morales, poeta jarandillano del siglo XXI.',
   texto:'',
   audio:'recursos/musica/Venero del Emperador.mp3'
 });
@@ -127,6 +127,6 @@ function cerrar(){document.querySelector('#modal').classList.remove('open');docu
 document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{document.querySelector('.filter.active').classList.remove('active');b.classList.add('active');filtro=b.dataset.filter;render();}));search.addEventListener('input',render);document.querySelector('.close').addEventListener('click',cerrar);document.querySelector('#modal').addEventListener('click',e=>{if(e.target.id==='modal')cerrar()});document.addEventListener('keydown',e=>{if(e.key==='Escape')cerrar()});document.querySelector('.menu').addEventListener('click',()=>{const n=document.querySelector('#nav');n.classList.toggle('open');document.querySelector('.menu').setAttribute('aria-expanded',n.classList.contains('open'))});document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.querySelector('#nav').classList.remove('open')));
 render();
 </script>
-<script src="fichas.js?v=20261209"></script>
+<script src="fichas.js?v=20261211"></script>
 <script src="portada.js"></script>
 </body></html>
