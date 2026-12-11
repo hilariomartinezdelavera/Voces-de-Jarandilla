@@ -89,17 +89,6 @@
       contextImage: `${imagePath}Ermita.png`,
       contextImageAlt: 'Ermita de Jarandilla',
       contextImageCaption: 'Jarandilla de la Vera'
-    },
-    'la-vera-y-mi-dulce-companera-nueva-grabacion': {
-      audio: `${musicPath}la vera y mi dulce compañera. (4).mp3`,
-      audioTitle: 'La Vera y mi dulce compañera',
-      autor: 'Compositor de la música y autor de la letra: Hilario, poeta jarandillano del siglo XXI.',
-      image: `${imagePath}fondo.png`,
-      imageAlt: 'Imagen del archivo cultural de Jarandilla',
-      imageCaption: 'Archivo cultural de Jarandilla',
-      contextImage: `${imagePath}Ermita.png`,
-      contextImageAlt: 'Ermita de Jarandilla',
-      contextImageCaption: 'Jarandilla de la Vera'
     }
   };
   const recordings = [];
