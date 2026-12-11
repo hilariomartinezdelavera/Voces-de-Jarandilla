@@ -89,9 +89,30 @@
       contextImage: `${imagePath}Ermita.png`,
       contextImageAlt: 'Ermita de Jarandilla',
       contextImageCaption: 'Jarandilla de la Vera'
+    },
+    'la-vera-y-mi-dulce-companera': {
+      audio: `${musicPath}la vera y mi dulce compañera. (4).mp3`,
+      audioTitle: 'La Vera y mi dulce compañera',
+      autor: 'Compositor de la música y autor de la letra: Hilario, poeta jarandillano del siglo XXI.',
+      format: 'Duración: 4:35',
+      image: `${imagePath}fondo.png`,
+      imageAlt: 'Imagen del archivo cultural de Jarandilla',
+      imageCaption: 'Archivo cultural de Jarandilla',
+      contextImage: `${imagePath}Ermita.png`,
+      contextImageAlt: 'Ermita de Jarandilla',
+      contextImageCaption: 'Jarandilla de la Vera'
     }
   };
-  const recordings = [];
+  const recordings = [{
+    id: 'romance-estripaterrones',
+    title: 'Romance del Estripaterrones Verato',
+    type: 'Romance musical',
+    audio: `${musicPath}Romance  del Estripaterrones Verato.mp3`,
+    audioTitle: 'Romance del Estripaterrones Verato',
+    format: 'Duración: 9:07',
+    attribution: 'Datos de procedencia, pendientes de documentación.',
+    text: null
+  }];
   const poems = [{
     title: 'Qué bonita es la vida',
     author: 'Hilario Martínez Morales',
@@ -205,7 +226,7 @@
         <p class="work-attribution">${escapeHtml(work.autor)}</p>
         ${history}
         ${lyrics}
-        ${renderPlayer(work.audio, work.audioTitle)}
+        ${renderPlayer(work.audio, work.audioTitle, work.format)}
         ${copyButton}
       </div>
     </article>`;
