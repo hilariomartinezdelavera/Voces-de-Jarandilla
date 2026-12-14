@@ -17,7 +17,7 @@ Abre `index.html` en un navegador o utiliza Live Server. No se necesitan framewo
 - `recursos/musica/`: grabaciones originales.
 - `recursos/imagenes/`: ilustraciones y referencia visual.
 
-Las letras existentes están conservadas en la lista `obras` de `index.html`. Para añadir una obra sonora, amplía los datos que utiliza `fichas.js` y enlaza el archivo original con una ruta relativa. Añade una transcripción únicamente cuando se disponga de su texto verificado. La ficha de «Villancico Jarandillano» está publicada provisionalmente; su grabación, letra y autoría están pendientes de confirmar. Las ilustraciones del archivo son recreaciones artísticas, no fotografías documentales.
+Las letras existentes están conservadas en la lista `obras` de `index.html`. Para añadir una obra sonora, amplía los datos que utiliza `fichas.js` y enlaza el archivo original con una ruta relativa. Añade una transcripción únicamente cuando se disponga de su texto verificado. La ficha de «Villancico Jarandillano» incluye la copla y un testimonio personal de Hilario Martínez Morales sobre las rondas de Nochebuena en las décadas de 1950, 1960 y 1970; la grabación y la autoría original siguen pendientes de confirmar. Las ilustraciones del archivo son recreaciones artísticas, no fotografías documentales.
 
 ## Inventario de recursos encontrado
 
