@@ -206,11 +206,23 @@
 
   function renderSong(work) {
     const title = work.titulo;
-    const artwork = renderArtwork(work.image, work.imageAlt, work.imageCaption);
-    const context = renderArtwork(work.contextImage, work.contextImageAlt, work.contextImageCaption, 'context-art');
+    const artwork = renderArtwork(
+      work.image || `${imagePath}fondo.png`,
+      work.imageAlt || 'Imagen del archivo cultural de Jarandilla',
+      work.imageCaption || 'Archivo cultural de Jarandilla'
+    );
+    const context = renderArtwork(
+      work.contextImage || `${imagePath}Ermita.png`,
+      work.contextImageAlt || 'Ermita de Jarandilla',
+      work.contextImageCaption || 'Jarandilla de la Vera',
+      'context-art'
+    );
     const lyrics = work.texto
       ? `<div class="lyrics song-lyrics" lang="es">${renderLyrics(work.texto)}</div>`
       : '<p class="transcription-note">Letra pendiente de transcripción.</p>';
+    const recording = work.audio
+      ? renderPlayer(work.audio, work.audioTitle, work.format)
+      : '<div class="recording"><span class="recording-label">Grabación pendiente</span><p class="transcription-note">El archivo de audio aún no se ha incorporado.</p></div>';
     const copyButton = work.texto
       ? `<button class="copy-btn" type="button" data-copy="${escapeHtml(work.id)}">Copiar letra</button>
         <span class="copy-status" role="status" aria-live="polite"></span>`
@@ -221,12 +233,12 @@
     return `<article class="work song-work" id="${escapeHtml(work.id)}">
       <div class="song-visual">${artwork}${context}</div>
       <div class="work-body">
-        <div class="work-type">Canción tradicional</div>
+        <div class="work-type">${escapeHtml(work.etiqueta || 'Canción tradicional')}</div>
         <h3>${escapeHtml(title)}</h3>
         <p class="work-attribution">${escapeHtml(work.autor)}</p>
         ${history}
         ${lyrics}
-        ${renderPlayer(work.audio, work.audioTitle, work.format)}
+        ${recording}
         ${copyButton}
       </div>
     </article>`;
