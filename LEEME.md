@@ -21,7 +21,7 @@ Las letras existentes están conservadas en la lista `obras` de `index.html`. Pa
 
 ## Inventario de recursos encontrado
 
-En `recursos/musica` se conservan las grabaciones originales. La web muestra `la vera y mi dulce compañera. (4).mp3` como canción de 4:35, `El niño perdido.mp3` como canción de 3:25 y `Romance  del Estripaterrones Verato.mp3` como romance musical de 9:07. El WAV de 92 MB del romance se conserva localmente como original, pero se excluye del repositorio. No se han encontrado las dos grabaciones de poemas anunciadas. La relación entre el audio del Cristo y la transcripción de la rogativa está pendiente de cotejo.
+En `recursos/musica` se conservan las grabaciones originales. La web muestra `la vera y mi dulce compañera. (4).mp3` como canción de 4:35, `El-nino-perdido.mp3` como canción de 3:25 y `Romance  del Estripaterrones Verato.mp3` como romance musical de 9:07. El WAV de 92 MB del romance se conserva localmente como original, pero se excluye del repositorio. No se han encontrado las dos grabaciones de poemas anunciadas. La relación entre el audio del Cristo y la transcripción de la rogativa está pendiente de cotejo.
 
 La web utiliza `fondo.png`, `virgen.png`, `cristo.png`, `altar.png`, `Ermita.png`, el retrato y las portadas de publicaciones. Las imágenes de referencia son maquetas y no se publican.
 

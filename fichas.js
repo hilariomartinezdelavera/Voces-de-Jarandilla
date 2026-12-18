@@ -103,7 +103,7 @@
       contextImageCaption: 'Jarandilla de la Vera'
     },
     'el-nino-perdido': {
-      audio: `${musicPath}El niño perdido.mp3`,
+      audio: `${musicPath}El-nino-perdido.mp3`,
       audioTitle: 'El niño perdido',
       autor: 'Autor de la música y la letra: Hilario Martínez Morales, poeta jarandillano del siglo XXI.',
       format: 'Duración: 3:25',
