@@ -101,6 +101,18 @@
       contextImage: `${imagePath}Ermita.png`,
       contextImageAlt: 'Ermita de Jarandilla',
       contextImageCaption: 'Jarandilla de la Vera'
+    },
+    'el-nino-perdido': {
+      audio: `${musicPath}El niño perdido.mp3`,
+      audioTitle: 'El niño perdido',
+      autor: 'Autor de la música y la letra: Hilario Martínez Morales, poeta jarandillano del siglo XXI.',
+      format: 'Duración: 3:25',
+      image: `${imagePath}fondo.png`,
+      imageAlt: 'Imagen del archivo cultural de Jarandilla',
+      imageCaption: 'Archivo cultural de Jarandilla',
+      contextImage: `${imagePath}Ermita.png`,
+      contextImageAlt: 'Ermita de Jarandilla',
+      contextImageCaption: 'Jarandilla de la Vera'
     }
   };
   const recordings = [{
