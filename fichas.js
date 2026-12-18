@@ -105,7 +105,7 @@
     'el-nino-perdido': {
       audio: `${musicPath}El-nino-perdido.mp3`,
       audioTitle: 'El niño perdido',
-      autor: 'Autor de la música y la letra: Hilario Martínez Morales, poeta jarandillano del siglo XXI.',
+      autor: 'Villancico muy antiguo que me cantaba mi abuela allá por los años 60 del siglo XX.',
       format: 'Duración: 3:25',
       image: `${imagePath}fondo.png`,
       imageAlt: 'Imagen del archivo cultural de Jarandilla',
