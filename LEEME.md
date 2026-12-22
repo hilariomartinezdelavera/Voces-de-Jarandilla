@@ -17,7 +17,7 @@ Abre `index.html` en un navegador o utiliza Live Server. No se necesitan framewo
 - `recursos/musica/`: grabaciones originales.
 - `recursos/imagenes/`: ilustraciones y referencia visual.
 
-Las letras existentes están conservadas en la lista `obras` de `index.html`. Para añadir una obra sonora, amplía los datos que utiliza `fichas.js` y enlaza el archivo original con una ruta relativa. Añade una transcripción únicamente cuando se disponga de su texto verificado. Ya se ha incorporado el estribillo de «El niño perdido»; la transcripción completa y la autoría original siguen pendientes de confirmar. La ficha provisional de «Villancico Jarandillano» seguirá pendiente hasta contar con la grabación y la transcripción completas. Las ilustraciones del archivo son recreaciones artísticas, no fotografías documentales.
+Las letras existentes están conservadas en la lista `obras` de `index.html`. Para añadir una obra sonora, amplía los datos que utiliza `fichas.js` y enlaza el archivo original con una ruta relativa. Añade una transcripción únicamente cuando se disponga de su texto verificado. El estribillo se ha incorporado a la ficha de «Esta noche es noche buena»; la grabación, la transcripción completa y la autoría original siguen pendientes de confirmar. «El niño perdido» vuelve a quedar sin ese estribillo. La ficha provisional de «Villancico Jarandillano» seguirá pendiente hasta contar con la grabación y la transcripción completas. Las ilustraciones del archivo son recreaciones artísticas, no fotografías documentales.
 
 ## Inventario de recursos encontrado
 
