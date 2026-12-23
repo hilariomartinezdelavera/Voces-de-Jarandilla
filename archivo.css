@@ -1650,6 +1650,7 @@
     "title title title"
     "attribution attribution attribution"
     "history history history"
+    "note note note"
     "lyrics lyrics lyrics"
     "recording-label recording-label recording-label"
     "player download copy"
@@ -1686,6 +1687,10 @@
   background:rgba(255,255,255,.1);
   border-left-color:#e8c58f;
   color:#f5ebdd;
+}
+
+#canciones .work-note{
+  grid-area:note;
 }
 
 #canciones .work-history h4{
@@ -1782,6 +1787,7 @@
       "title title"
       "attribution attribution"
       "history history"
+      "note note"
       "lyrics lyrics"
       "recording-label recording-label"
       "player player"
