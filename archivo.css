@@ -1884,7 +1884,7 @@
 
 #canciones .work-history p{
   color:#273830;
-  font-size:clamp(14px,1.15vw,16px);
+  font-size:clamp(18px,1.25vw,20px);
   line-height:1.75;
 }
 
