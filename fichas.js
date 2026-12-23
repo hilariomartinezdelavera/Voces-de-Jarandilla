@@ -243,7 +243,7 @@
       ? `<aside class="work-history"><h4>Breve historia</h4><p>${escapeHtml(work.history)}</p></aside>`
       : '';
     const note = work.note
-      ? `<aside class="work-history"><h4>Nota</h4><p>${escapeHtml(work.note)}</p></aside>`
+      ? `<aside class="work-history work-note"><h4>Nota</h4><p>${escapeHtml(work.note)}</p></aside>`
       : '';
     return `<article class="work song-work" id="${escapeHtml(work.id)}">
       <div class="song-visual">${artwork}${context}</div>

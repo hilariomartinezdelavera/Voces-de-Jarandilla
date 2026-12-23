@@ -1881,3 +1881,7 @@
   font-size:clamp(14px,1.15vw,16px);
   line-height:1.75;
 }
+
+#canciones .work-note p{
+  font-size:clamp(17px,1.5vw,19px);
+}
