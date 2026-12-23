@@ -113,6 +113,30 @@
       contextImage: `${imagePath}Ermita.png`,
       contextImageAlt: 'Ermita de Jarandilla',
       contextImageCaption: 'Jarandilla de la Vera'
+    },
+    'esta-noche-es-noche-buena': {
+      audio: `${musicPath}Está noche es noche buena.mp3`,
+      audioTitle: 'Esta noche es noche buena',
+      autor: 'Autoría y procedencia pendientes de confirmar.',
+      format: 'Villancico tradicional de Jarandilla',
+      image: `${imagePath}fondo.png`,
+      imageAlt: 'Imagen del archivo cultural de Jarandilla',
+      imageCaption: 'Archivo cultural de Jarandilla',
+      contextImage: `${imagePath}Ermita.png`,
+      contextImageAlt: 'Ermita de Jarandilla',
+      contextImageCaption: 'Jarandilla de la Vera'
+    },
+    'villancico-jarandillano': {
+      audio: `${musicPath}villancico jarandillano.mp3`,
+      audioTitle: 'Villancico Jarandillano',
+      autor: 'Autoría pendiente de confirmar.',
+      format: 'Villancico tradicional de Jarandilla',
+      image: `${imagePath}fondo.png`,
+      imageAlt: 'Imagen del archivo cultural de Jarandilla',
+      imageCaption: 'Archivo cultural de Jarandilla',
+      contextImage: `${imagePath}Ermita.png`,
+      contextImageAlt: 'Ermita de Jarandilla',
+      contextImageCaption: 'Jarandilla de la Vera'
     }
   };
   const recordings = [{
