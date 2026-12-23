@@ -242,6 +242,9 @@
     const history = work.history
       ? `<aside class="work-history"><h4>Breve historia</h4><p>${escapeHtml(work.history)}</p></aside>`
       : '';
+    const note = work.note
+      ? `<aside class="work-history"><h4>Nota</h4><p>${escapeHtml(work.note)}</p></aside>`
+      : '';
     return `<article class="work song-work" id="${escapeHtml(work.id)}">
       <div class="song-visual">${artwork}${context}</div>
       <div class="work-body">
@@ -249,6 +252,7 @@
         <h3>${escapeHtml(title)}</h3>
         <p class="work-attribution">${escapeHtml(work.autor)}</p>
         ${history}
+        ${note}
         ${lyrics}
         ${recording}
         ${copyButton}
